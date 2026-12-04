@@ -1,28 +1,35 @@
-# Engineering Portfolio
+# S2DS4ks
 
-Projects in robotics, control systems, mechatronics, computational engineering, scientific computing, and signal processing. The portfolio covers laboratory experiments, numerical studies, CAD design and team coursework.
+**Sun Yat-sen University · Aerospace Engineering**
 
-## Selected projects
+Engineering projects in robotics, control, mechatronics, computational engineering, and scientific computing. The project pages identify the underlying evidence as bench measurements, numerical simulation, or design review.
 
-| Project | Area | Work |
-| --- | --- | --- |
-| [UAV-Mounted Manipulator Design](https://github.com/GITHUB_USERNAME/aerial-manipulator-design) | Robotics · Mechatronics | SolidWorks assembly variants, actuator packaging, forward kinematics and engineering review records. |
-| [Quanser Aero Modeling and Disturbance Rejection](https://github.com/GITHUB_USERNAME/quanser-aero-control) | Control Systems | Two-axis laboratory plant with pitch and yaw control models. |
-| [Guided-Wave Analysis of CFRP Bolted Joints](https://github.com/GITHUB_USERNAME/cfrp-guided-wave-monitoring) | Signal Processing | Compare ultrasonic guided-wave measurements across loading and unloading conditions. |
-| [NACA 0012 CFD and Surrogate Modeling](https://github.com/GITHUB_USERNAME/naca0012-cfd-surrogate) | Computational Engineering | Hicks–Henne geometry perturbations, Latin hypercube sampling and exploratory aerodynamic optimization. |
-| [Satellite Orbit Least Squares and Recursive Estimation](https://github.com/GITHUB_USERNAME/satellite-orbit-estimation) | Scientific Computing | Estimate radius and initial phase in a planar circular orbit from simulated range and bearing. |
-| [Beam Modal and Structural Dynamics Analysis](https://github.com/GITHUB_USERNAME/beam-modal-analysis) | Computational Engineering | Compare analytic, Rayleigh–Ritz and Hermite finite-element predictions for a beam. |
+## Robotics and mechatronics
 
-## Additional work
+- [Servo response analysis](https://github.com/S2DS4ks/servo-response-analysis) — Bench input/output response with amplitude ratios, zero crossings, and FFT phase estimates.
+- [UAV-mounted manipulator](https://github.com/S2DS4ks/aerial-manipulator-design) — Actuator packaging, forward kinematics, and version-specific SolidWorks interference evidence.
+- [UAV waypoint racing simulation](https://github.com/S2DS4ks/uav-racing-simulation) — Waypoint trajectory following, PD control, simulated wind, and proximity scoring.
 
-| Project | Area | Work |
-| --- | --- | --- |
-| [Servo Time and Frequency Response](https://github.com/GITHUB_USERNAME/servo-response-analysis) | Signal Processing | Bench response analysis using recorded input and output channels. |
-| [Three-Axis Gyro Calibration](https://github.com/GITHUB_USERNAME/gyro-turntable-calibration) | Mechatronics | Turntable-based gyro error identification and attitude integration comparison. |
-| [Sustainable Tourism Modeling · 2025 MCM](https://github.com/GITHUB_USERNAME/sustainable-tourism-mcm-2025) | Scientific Computing | Team modeling paper on sustainable tourism policy for Juneau. |
-| [STK–MATLAB Orbit and Constellation Simulation](https://github.com/GITHUB_USERNAME/stk-orbit-constellation) | Computational Engineering | Orbital mechanics coursework using STK scenarios and MATLAB automation. |
-| [Image Perception Laboratory Exercises](https://github.com/GITHUB_USERNAME/image-perception-labs) | Signal Processing | Course report with MATLAB examples for digit classification, image preprocessing and vehicle-template tracking. |
-| [GNSS/INS Simulation Study](https://github.com/GITHUB_USERNAME/gnss-ins-simulation-study) | Control Systems · Signal Processing | Course simulation evidence for inertial integration and position/velocity correction with synthetic observations. |
-| [UAV Waypoint Racing Simulation](https://github.com/GITHUB_USERNAME/uav-racing-simulation) | Robotics · Control Systems | MATLAB simulation package for waypoint navigation with wind and obstacle scoring. |
+## Control systems and state estimation
 
-Each project includes an English and Chinese technical summary. Project pages document whether their evidence comes from laboratory measurements, numerical simulation, or design review.
+- [Quanser Aero control](https://github.com/S2DS4ks/quanser-aero-control) — Pitch and yaw plant models, PID frequency response, and LESO disturbance estimation. Includes theoretical Bode replays.
+- [Gyro turntable calibration](https://github.com/S2DS4ks/gyro-turntable-calibration) — Per-axis least squares and bias-compensated attitude integration. Workbook replay documents the row mismatch.
+- [Satellite orbit estimation](https://github.com/S2DS4ks/satellite-orbit-estimation) — Simulated range and bearing, batch least squares, recursive updates, and covariance interpretation.
+- [GNSS/INS simulation study](https://github.com/S2DS4ks/gnss-ins-simulation-study) — Synthetic observations, offline inertial propagation, and a fixed-gain correction schematic.
+
+## Computational engineering
+
+- [NACA 0012 CFD and surrogate modeling](https://github.com/S2DS4ks/naca0012-cfd-surrogate) — Hicks–Henne geometry, Latin hypercube sampling, Fluent cases, and exploratory lift–drag Pareto search.
+- [STK orbit and constellation studies](https://github.com/S2DS4ks/stk-orbit-constellation) — Walker constellation coverage, revisit analysis, and orbital maneuver scenarios using MATLAB automation.
+- [Beam modal analysis](https://github.com/S2DS4ks/beam-modal-analysis) — Analytical, Ritz, and Hermite FEM comparisons for clamped–free and clamped–clamped beams.
+
+## Scientific computing
+
+- [Sustainable tourism · MCM 2025](https://github.com/S2DS4ks/sustainable-tourism-mcm-2025) — Team study of Juneau policy scenarios with economic, environmental, and social criteria.
+
+## Signal processing
+
+- [CFRP guided-wave monitoring](https://github.com/S2DS4ks/cfrp-guided-wave-monitoring) — Ultrasonic loading and unloading traces, baseline removal, and peak-to-peak features.
+- [Image perception labs](https://github.com/S2DS4ks/image-perception-labs) — Grayscale preprocessing, digit CNN examples, and multi-template tracking documented in course reports.
+
+Each project provides an English and Chinese technical summary.
